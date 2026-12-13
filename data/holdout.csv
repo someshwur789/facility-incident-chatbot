@@ -1,0 +1,33 @@
+text,category,priority
+water heater in the guest bathroom has started leaking,Plumbing,Medium
+pantry sink is blocked again,Plumbing,Medium
+we have had no water in the ladies toilet since morning,Plumbing,High
+a water main has burst and the ground floor is flooded,Plumbing,Critical
+the flush button is slightly loose,Plumbing,Low
+socket under my table stopped giving power,Electrical,Medium
+we saw sparks from the distribution board,Electrical,Critical
+one of the lamps in the passage has fused,Electrical,Low
+power keeps tripping and nobody can work,Electrical,High
+aircon in the conference hall is not cooling much,HVAC,Medium
+the AC has completely stopped and people are sweating,HVAC,High
+the air vent smells a bit musty,HVAC,Low
+two visitors are trapped inside the lift,Elevator,Critical
+service elevator has been out of order since yesterday,Elevator,High
+lift call button downstairs does nothing,Elevator,Medium
+I can smell smoke near the archive room,Fire & Safety,Critical
+extinguisher on floor 2 is missing,Fire & Safety,Medium
+the emergency exit is locked with a chain,Fire & Safety,High
+my wallet was taken from my drawer,Security,High
+ID card is not being accepted at the turnstile,Security,Medium
+the parking CCTV has stopped recording,Security,Medium
+nobody in the building can get online,IT & Network,Critical
+the screen in meeting room 3 stays blank,IT & Network,Medium
+need a replacement mouse,IT & Network,Low
+there is a rat in the cafeteria,Cleaning & Pest,High
+ants crawling all over the pantry counter,Cleaning & Pest,Medium
+the waste basket near the printer needs emptying,Cleaning & Pest,Low
+restroom on 4th floor stinks,Cleaning & Pest,Medium
+a section of the false ceiling has collapsed,Structural & Carpentry,Critical
+wheel came off my office chair,Structural & Carpentry,Medium
+window in the lobby is shattered,Structural & Carpentry,High
+wall paint is chipped near the entrance,Structural & Carpentry,Low

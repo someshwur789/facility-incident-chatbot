@@ -1,0 +1,13 @@
+{
+  "training_rows": 5445,
+  "verified_db_incidents": 0,
+  "holdout_rows": 32,
+  "category": {
+    "holdout_accuracy": 0.969,
+    "holdout_macro_f1": 0.962
+  },
+  "priority": {
+    "holdout_accuracy": 0.875,
+    "holdout_macro_f1": 0.859
+  }
+}

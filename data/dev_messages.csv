@@ -1,0 +1,49 @@
+text,category,priority
+the geyser in the gents washroom is leaking all over,Plumbing,Medium
+water pouring from the roof into the accounts office,Plumbing,High
+basin won't drain,Plumbing,Medium
+a pipe just burst in the basement and it's flooding,Plumbing,Critical
+kitchen faucet drips all night,Plumbing,Low
+nothing comes out of any tap on level 2,Plumbing,High
+i smell something burning near the meter box,Electrical,Critical
+the plug next to my seat is dead,Electrical,Medium
+whole wing has gone dark no current,Electrical,Critical
+bulb gone in the corridor,Electrical,Low
+lights blinking nonstop in the training hall,Electrical,Medium
+a wire is sticking out of the wall and it sparked,Electrical,Critical
+it's like an oven in here the aircon stopped,HVAC,High
+AC barely cools our cabin,HVAC,Medium
+weird rattle from the air conditioner,HVAC,Low
+server room is getting really hot the cooling unit died,HVAC,Critical
+drops of water falling from the split unit,HVAC,Medium
+my colleague is stuck in the elevator,Elevator,Critical
+lift not moving at all since 9am,Elevator,High
+the button for 4th floor in the lift doesn't work,Elevator,Medium
+number panel in lift is wrong,Elevator,Low
+there's smoke coming from the store room,Fire & Safety,Critical
+somebody smells gas in the canteen kitchen,Fire & Safety,Critical
+the red extinguisher by the door is past its date,Fire & Safety,Medium
+fire alarm didn't ring during the test,Fire & Safety,High
+green exit light not glowing,Fire & Safety,Low
+a stranger without ID is wandering around our floor,Security,High
+my badge won't open the door,Security,Medium
+camera at the gate seems switched off,Security,Medium
+someone stole my phone from the desk,Security,High
+lost the key to my drawer unit,Security,Low
+no one can connect to the internet in the entire company,IT & Network,Critical
+wifi crawling today,IT & Network,Medium
+projector in the boardroom shows nothing,IT & Network,Medium
+toner finished on the printer,IT & Network,Low
+our team lost network connection,IT & Network,High
+saw a mouse running near the lunch boxes,Cleaning & Pest,High
+trash bins overflowing,Cleaning & Pest,Low
+loads of cockroaches behind the fridge,Cleaning & Pest,Medium
+someone spilt coffee on the carpet,Cleaning & Pest,Low
+loo is filthy and stinking,Cleaning & Pest,Medium
+shattered glass lying on the walkway,Cleaning & Pest,High
+chunk of the ceiling came down,Structural & Carpentry,Critical
+my chair's armrest broke,Structural & Carpentry,Medium
+window pane cracked badly and may fall,Structural & Carpentry,High
+paint flaking on the lobby wall,Structural & Carpentry,Low
+the cabin door won't shut,Structural & Carpentry,Medium
+huge crack spreading across the pillar,Structural & Carpentry,High
